@@ -181,8 +181,8 @@ A cascading pipeline that only escalates cost when it needs to:
 ## 🚀 Run Locally
 
 ```bash
-git clone <YOUR_GIT_URL>
-cd <PROJECT_NAME>
+git clone https://github.com/atharva7406/khaatakit-mobile.git
+cd khaatakit-mobile
 npm install
 npm run dev
 ```
